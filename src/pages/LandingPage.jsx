@@ -24,7 +24,7 @@ export const LandingPage = () => {
                             Your Health Records. <span className="text-primary-200">Your Control.</span>
                         </h1>
                         <p className="mt-6 max-w-2xl mx-auto text-xl text-primary-100">
-                            A decentralized, secure, and patient-centric system for managing medical history. No central servers, just you and your blockchain-secured data.
+                            A decentralized, secure, and patient centric system for managing medical history. No central servers, just you and your blockchain secured data.
                         </p>
                         <div className="mt-10 flex justify-center gap-4">
                             <Button
